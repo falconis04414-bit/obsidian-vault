@@ -1,0 +1,218 @@
+{
+  "main": {
+    "id": "60bb2255534dd942",
+    "type": "split",
+    "children": [
+      {
+        "id": "cbe7a83a5a60b324",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "53503ec352e39d2a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Knowledge/mistakes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "mistakes"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "abc8b3953c81b868",
+    "type": "split",
+    "children": [
+      {
+        "id": "e34700e5210c3f02",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e8ddb2f0851d2ef9",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "ファイルエクスプローラ"
+            }
+          },
+          {
+            "id": "419a56d7b661a47a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "検索"
+            }
+          },
+          {
+            "id": "b14dd9ae38f5c54b",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "ブックマーク"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "6d81ae0c9d16ab76",
+    "type": "split",
+    "children": [
+      {
+        "id": "b9ea1c6a2f373d11",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c79528540ad47584",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Knowledge/mistakes.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "mistakesへのバックリンク"
+            }
+          },
+          {
+            "id": "cc8fe602df8022a5",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Knowledge/mistakes.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "mistakesからのアウトゴーイングリンク"
+            }
+          },
+          {
+            "id": "44c5d6442ff2d567",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "タグ"
+            }
+          },
+          {
+            "id": "87572974a414d915",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "すべてのプロパティ"
+            }
+          },
+          {
+            "id": "4841643494c4e8e3",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Knowledge/mistakes.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "mistakesのアウトライン"
+            }
+          },
+          {
+            "id": "fce11e13ffece49f",
+            "type": "leaf",
+            "state": {
+              "type": "claudian-view",
+              "state": {},
+              "icon": "bot",
+              "title": "Claudian"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 918.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:クイックスイッチャーを開く": false,
+      "graph:グラフビューを開く": false,
+      "canvas:新規キャンバスを作成": false,
+      "daily-notes:今日のデイリーノートを開く": false,
+      "templates:テンプレートを挿入": false,
+      "command-palette:コマンドパレットを開く": false,
+      "bases:新規ベースを作成": false,
+      "obsidian42-brat:BRAT": false,
+      "realclaudian:Open Claudian": false
+    }
+  },
+  "active": "53503ec352e39d2a",
+  "lastOpenFiles": [
+    "ようこそ.md",
+    "Preferences",
+    "Projects",
+    "Decisions",
+    "Knowledge/mistakes.md",
+    "Knowledge",
+    "Daily/README.md",
+    "Daily",
+    "Resources/README.md",
+    "Resources",
+    "Projects/README.md",
+    "Areas/README.md",
+    "Areas",
+    "Home.md",
+    "Home.md.tmp.28960.4c33978a654b",
+    "CLAUDE.md",
+    "CLAUDE.md.tmp.29628.6b60cd4ff300"
+  ]
+}

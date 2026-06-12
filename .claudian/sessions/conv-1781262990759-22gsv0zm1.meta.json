@@ -1,0 +1,24 @@
+{
+  "id": "conv-1781262990759-22gsv0zm1",
+  "providerId": "claude",
+  "title": "やっほー",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1781262990761,
+  "updatedAt": 1781264051008,
+  "lastResponseAt": 1781264051008,
+  "sessionId": "e42f2ffb-9485-4ca9-b83b-8a77965e1342",
+  "providerState": {
+    "providerSessionId": "e42f2ffb-9485-4ca9-b83b-8a77965e1342"
+  },
+  "currentNote": "ようこそ.md",
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 8,
+    "cacheCreationInputTokens": 206,
+    "cacheReadInputTokens": 25639,
+    "contextWindow": 200000,
+    "contextTokens": 25853,
+    "percentage": 13,
+    "contextWindowIsAuthoritative": true
+  }
+}
